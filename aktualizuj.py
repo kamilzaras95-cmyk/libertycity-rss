@@ -1,4 +1,7 @@
-"""Buduje rss.xml z modami do GTA 6 z LibertyCity, od najnowszych.
+"""Buduje rss.xml z modami do GTA 6 z LibertyCity, w kolejnosci ze strony.
+
+Strona uklada liste wedlug ostatniej aktualizacji, wiec odswiezony mod wraca
+na gore. mody.json trzyma mody w tej samej kolejnosci.
 
 Pierwsze uruchomienie czyta wszystkie strony listy, kolejne tylko poczatek.
 Uzywa wylacznie biblioteki standardowej Pythona.
@@ -83,7 +86,9 @@ def mody_ze_strony(html):
 
 
 def zbierz(baza, max_stron):
+    """Czyta strony od gory, az trafi na fragment ulozony tak jak poprzednio."""
     pelne = not baza
+    swieze = {}
     for nr in range(1, max_stron + 1):
         html = pobierz(LISTA if nr == 1 else f"{LISTA}page{nr}/")
         strona = mody_ze_strony(html) if html else {}
@@ -91,32 +96,42 @@ def zbierz(baza, max_stron):
             if nr == 1:
                 raise SystemExit("Pierwsza strona nie ma zadnych modow. RSS zostaje bez zmian.")
             break
-        nowe = [i for i in strona if i not in baza]
-        baza.update(strona)
+        nowe = [i for i in strona if i not in baza and i not in swieze]
+        dalej = [i for i in baza if i not in swieze][:len(strona)]
+        bez_zmian = dalej == list(strona)
+        for i, m in strona.items():
+            swieze.setdefault(i, m)
         print(f"strona {nr}: {len(strona)} pozycji, nowych {len(nowe)}", flush=True)
-        if not pelne and nr >= MIN_STRON and not nowe:
+        if not pelne and nr >= MIN_STRON and bez_zmian:
             break
         time.sleep(PRZERWA)
-    return baza
+    return {**swieze, **{i: m for i, m in baza.items() if i not in swieze}}
 
 
-def data_rss(mod_id, dzien):
-    # Strona podaje sam dzien. Godzina pochodzi z numeru moda, wiec jest stala
-    # i uklada mody z jednego dnia w kolejnosci dodania.
-    d = datetime.strptime(dzien, "%Y-%m-%d").replace(tzinfo=timezone.utc)
-    return format_datetime(d + timedelta(seconds=int(mod_id) % 10000))
+def daty(lista):
+    """Daty malejace zgodnie z kolejnoscia na stronie.
+
+    Lista podaje tylko dzien dodania, nie aktualizacji. Mod stojacy wyzej byl
+    ruszany nie wczesniej niz te pod nim, wiec dostaje co najmniej ich dzien.
+    Sekundy ukladaja mody w obrebie dnia.
+    """
+    wynik, dzien = [], ""
+    for nr, (_, m) in enumerate(reversed(lista)):
+        dzien = max(dzien, m["data"])
+        d = datetime.strptime(dzien, "%Y-%m-%d").replace(tzinfo=timezone.utc)
+        wynik.append(format_datetime(d + timedelta(seconds=min(nr, 86399))))
+    return wynik[::-1]
 
 
 def zbuduj(baza):
     lista = [(i, m) for i, m in baza.items() if m["kategoria"][:1] and m["kategoria"][0] not in POMIJANE]
-    lista.sort(key=lambda p: (p[1]["data"], int(p[0])), reverse=True)
     w = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">',
          "<channel>", "<title>LibertyCity: GTA 6 (od najnowszych)</title>", f"<link>{LISTA}</link>",
          "<description>Nieoficjalna lista modow do GTA 6 z LibertyCity</description>", "<language>en</language>"]
-    for i, m in lista:
+    for (_, m), data in zip(lista, daty(lista)):
         w += ["<item>", f"<title>{escape(m['tytul'])}</title>", f"<link>{escape(m['link'])}</link>",
-              f"<guid isPermaLink=\"true\">{escape(m['link'])}</guid>", f"<pubDate>{data_rss(i, m['data'])}</pubDate>"]
+              f"<guid isPermaLink=\"true\">{escape(m['link'])}</guid>", f"<pubDate>{data}</pubDate>"]
         if m["autor"]:
             w.append(f"<dc:creator>{escape(m['autor'])}</dc:creator>")
         w += [f"<category>{escape(k)}</category>" for k in m["kategoria"][-1:]]
@@ -133,8 +148,7 @@ def main():
     baza = json.loads(BAZA.read_text(encoding="utf-8")) if BAZA.exists() else {}
     baza = zbierz(baza, max_stron)
     xml, ile = zbuduj(baza)
-    uporzadkowana = dict(sorted(baza.items(), key=lambda p: -int(p[0])))
-    BAZA.write_text(json.dumps(uporzadkowana, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    BAZA.write_text(json.dumps(baza, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     RSS.write_text(xml, encoding="utf-8", newline="\n")
     print(f"Gotowe: {ile} modow w rss.xml, {len(baza)} pozycji w bazie")
 
