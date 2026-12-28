@@ -14,9 +14,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 aktualizuj.py
+      - run: python3 rankingi.py
+        continue-on-error: true
       - name: Zapisz zmiany
         run: |
           git add mody.json rss.xml
+          git add najczesciej-pobierane.xml popularne-7-dni.xml najwyzej-oceniane.xml rankingi-data.txt || true
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
