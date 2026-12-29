@@ -60,7 +60,7 @@ def skrot(ile):
     return f"{ile / 1000:.1f}".removesuffix(".0") + "K" if ile >= 1000 else str(ile)
 
 
-def zapisz(plik, nazwa, mody):
+def zapisz(plik, nazwa, mody, pole="pobrania"):
     w = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">',
          "<channel>", f"<title>{escape(nazwa)}</title>", f"<link>{LISTA}</link>",
@@ -71,7 +71,11 @@ def zapisz(plik, nazwa, mody):
             liczby.append(f"{skrot(m['pobrania'])} downloads")
         if m.get("ocena"):
             liczby.append(f"rating {m['ocena']:g}/10")
-        w += ["<item>", f"<title>{escape(m['tytul'])}</title>", f"<link>{escape(m['link'])}</link>",
+        # Tequila nie pokazuje opisu na kafelkach, wiec miejsce i liczba sa w nazwie
+        liczba = f"{m.get('ocena', 0):g}/10" if pole == "ocena" else skrot(m.get("pobrania", 0))
+        # przecinek, bo liczbe z kropka Tequila bierze za wersje moda
+        tytul = f"#{nr} · {liczba.replace('.', ',')} · {m['tytul']}"
+        w += ["<item>", f"<title>{escape(tytul)}</title>", f"<link>{escape(m['link'])}</link>",
               f"<guid isPermaLink=\"true\">{escape(m['link'])}</guid>",
               f"<pubDate>{format_datetime(START - timedelta(days=nr))}</pubDate>"]
         if m["autor"]:
@@ -97,7 +101,7 @@ def main():
     pobierane, oceniane = zbierz("sort-hitsD", stron), zbierz("sort-ratingD", stron)
     od = (teraz - timedelta(days=DNI)).strftime("%Y-%m-%d")
     zapisz("najczesciej-pobierane.xml", "LibertyCity: najczesciej pobierane", pobierane)
-    zapisz("najwyzej-oceniane.xml", "LibertyCity: najwyzej oceniane", oceniane)
+    zapisz("najwyzej-oceniane.xml", "LibertyCity: najwyzej oceniane", oceniane, "ocena")
     zapisz("popularne-7-dni.xml", "LibertyCity: popularne z 7 dni",
            {i: m for i, m in pobierane.items() if m["data"] >= od})
     znacznik.write_text(teraz.isoformat(timespec="seconds") + "\n", encoding="utf-8", newline="\n")
