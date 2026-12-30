@@ -1,4 +1,572 @@
 {
+ "252029": {
+  "tytul": "SeamlessFPV",
+  "link": "https://libertycity.net/files/gta-6/252029-seamlessfpv.html",
+  "data": "2026-12-30",
+  "autor": "Tunnel Flyer",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "SeamlessFPV for GTA 6 SeamlessFPV adds GTA 6's built-in first-person view to the standard camera-switch cycle, just like in GTA 5. You can smoothly switch between third-person camera distances and first-person view using the regular camera butt...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seamless-first-person-view-gta5-style_1798602117_832580.webp"
+ },
+ "252076": {
+  "tytul": "Maze Dyno — an in-game phone dyno and performance timer",
+  "link": "https://libertycity.net/files/gta-6/252076-maze-dyno-an-in-game-phone-dyno-and.html",
+  "data": "2026-12-30",
+  "autor": "maze179",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Did that engine swap really make the car faster? Open Maze Dyno on your in-game phone, floor it on a long road, and see the car's power and torque on a graph. Fit new parts, run it again, and compare results. Key Features: Power graph: power ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-dyno-dinostend-i-zamer-razgona-vo_1798621466_680267.webp"
+ },
+ "252075": {
+  "tytul": "Maze Engines — 23 custom 3D engine models under the hood for Maze Speedworks",
+  "link": "https://libertycity.net/files/gta-6/252075-maze-engines-23-custom-3d-engine-models.html",
+  "data": "2026-12-30",
+  "autor": "maze179",
+  "kategoria": [
+   "Mods",
+   "Various mods"
+  ],
+  "opis": "This is an add-on that requires Maze Speedworks, which sells the engine swaps and gives the car its new performance and sound. Install that first — if it is missing, Maze Engines tells you on screen when the game starts. Swap an engine in the worksho...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-engines-23-3d-modeli-dvigatelejj_1798621191_32395.webp"
+ },
+ "251391": {
+  "tytul": "KZIOX OS - New Phone",
+  "link": "https://libertycity.net/files/gta-6/251391-kziox-os-new-phone.html",
+  "data": "2026-12-25",
+  "autor": "Kziox",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "KZIOX OS 1.5 by Kziox A new phone inside your GTA VI phone, for story mode. The game's own apps, the apps of your other mods and new ones, on one clean home screen. NEW IN 1.5: IT WORKS WITH EVERYTHING ELSE NOW - Fixed: the phone stayed the ol...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-os-a-new-phone-for-gta-vi_1798211195_640652.webp"
+ },
+ "252074": {
+  "tytul": "Andrea's ReLove — story-friendly swap replacing Lucia with Andrea",
+  "link": "https://libertycity.net/files/gta-6/252074-andreas-relove-story-friendly-swap.html",
+  "data": "2026-12-30",
+  "autor": "Amai",
+  "kategoria": [
+   "Skins",
+   "Character changing"
+  ],
+  "opis": "A story-friendly GTA VI mod (build 1.0.2.1) where Andrea takes Lucia's place, dressed for each scene. Version 1.2.0 is built from Mandy's ReLove 1.4.1. It has been played in the game by one person for a few hours, not through the whole stor...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/andreas-relove-zamena-lucia-na-andrea-s_1798620729_129957.webp"
+ },
+ "251300": {
+  "tytul": "Leonida Films: Adult Star Career (18+)",
+  "link": "https://libertycity.net/files/gta-6/251300-leonida-films-adult-star-career-18.html",
+  "data": "2026-12-25",
+  "autor": "Kziox",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "LEONIDA FILMS (18+) by Kziox, version 1.4.3 Start as a nobody and become Leonida's biggest adult star. Two new phone apps, five studios, twenty co-stars and a full awards night on stage. ADULTS ONLY. All characters are fictional adults. NEW I...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/a8ff18ab90d7837ab441004f4bc14711.webp"
+ },
+ "251714": {
+  "tytul": "Flitz – Ride-Hailing Job with Phone App",
+  "link": "https://libertycity.net/files/gta-6/251714-flitz-ride-hailing-job-with-phone-app.html",
+  "data": "2026-12-27",
+  "autor": "Nukkye",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Flitz turns you into a ride-hailing driver in GTA VI. Everything runs through its own app on the in-game phone: accept orders, pick up passengers, collect star ratings and build your own company. The app, all messages and everything passengers say ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flitz-rabota-voditelem-taksi-cherez_1798619835_891844.webp"
+ },
+ "252065": {
+  "tytul": "KZIOX Real 3.0",
+  "link": "https://libertycity.net/files/gta-6/252065-kziox-real-3-0.html",
+  "data": "2026-12-30",
+  "autor": "Kziox",
+  "kategoria": [
+   "Mods",
+   "Graphic mods"
+  ],
+  "opis": "A realistic visual overhaul for GTA VI. It makes the game look like real life: natural lighting all day, a small AI that works on the image while you play, new roads, grass and sand, and a chest camera that feels like bodycam footage. New in 3.0: ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_191337.webp"
+ },
+ "252070": {
+  "tytul": "Turkish Dispatch — Turkish voiceover for police radio",
+  "link": "https://libertycity.net/files/gta-6/252070-turkish-dispatch-turkish-voiceover-for.html",
+  "data": "2026-12-30",
+  "autor": "Joune",
+  "kategoria": [
+   "Mods",
+   "New sounds"
+  ],
+  "opis": "Translates the English police radio in GTA VI into Turkish. When you are wanted, you hear the dispatch center, units in the field, and the police helicopter in Turkish. Announcements are chosen based on what is happening in the game: if the police ar...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/turkish-dispatch-tureckaja-ozvuchka_1798617596_795279.webp"
+ },
+ "252069": {
+  "tytul": "Turkish GPS Guide — Turkish voice navigation for GTA VI",
+  "link": "https://libertycity.net/files/gta-6/252069-turkish-gps-guide-turkish-voice.html",
+  "data": "2026-12-30",
+  "autor": "Joune",
+  "kategoria": [
+   "Mods",
+   "New sounds"
+  ],
+  "opis": "Mark a destination and Joune_GPS guides you there with Turkish voice directions. It only reads your current route and never changes it. Key Features: 19 Turkish voice lines: turns, forks, roundabout exits, U-turns, rerouting, and arrival. Speaks...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/turkish-gps-guide-tureckaja-golosovaja_1798617473_292448.webp"
+ },
+ "252068": {
+  "tytul": "Nitro Button — split nitro and horn keys on keyboard",
+  "link": "https://libertycity.net/files/gta-6/252068-nitro-button-split-nitro-and-horn-keys.html",
+  "data": "2026-12-30",
+  "autor": "Joune",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "In GTA VI, nitro and the horn share one key, so you cannot honk at full throttle in a car with nitro. Nitro Button splits them: Left Shift activates nitro, while your horn key only sounds the horn. Key Features: Uses the game’s own nitro, keeping ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nitro-button-razdelenie-knopok-nitro-i_1798617207_74747.webp"
+ },
+ "252067": {
+  "tytul": "Steady Time — run the game's clock at a steady customizable pace",
+  "link": "https://libertycity.net/files/gta-6/252067-steady-time-run-the-games-clock-at-a.html",
+  "data": "2026-12-30",
+  "autor": "LCBuffalo",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "A ViceHook plugin for GTA VI (build 1.0.2.1) that runs the game's clock at a steady pace of your choosing: how many real seconds one game minute lasts by day and by night. The game's own pace speeds up and slows down throughout the day, whi...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/steady-time-nastrojjka-postojannojj_1798616866_462255.webp"
+ },
+ "252066": {
+  "tytul": "Wait Your Turn — drivers behind you wait in line and keep quiet",
+  "link": "https://libertycity.net/files/gta-6/252066-wait-your-turn-drivers-behind-you-wait.html",
+  "data": "2026-12-30",
+  "autor": "LCBuffalo",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "A small ViceHook plugin for GTA VI (build 1.0.2.1). When you stop at a red light, a stop sign, a closed railroad crossing, a closed drawbridge, or behind another car, the drivers behind you wait in line and keep quiet instead of honking and trying to...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wait-your-turn-voditeli-pozadi-zhdut-v_1798616518_308599.webp"
+ },
+ "252064": {
+  "tytul": "RydeMe Escort — drive for RydeMe around Vice City",
+  "link": "https://libertycity.net/files/gta-6/252064-rydeme-escort-drive-for-rydeme-around.html",
+  "data": "2026-12-30",
+  "autor": "LCBuffalo",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "A ViceHook plugin for GTA VI (build 1.0.2.1) that lets you drive for RydeMe. Log on in your own car, pick up Ryders around Vice City, get them there in one piece, and live with the reviews. Right now, pickup and drop-off locations focus on Vice City,...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rydeme-escort-rabota-voditelem-servisa_1798616254_51040.webp"
+ },
+ "251975": {
+  "tytul": "iPhone 18 Pro Max (Burgundy)",
+  "link": "https://libertycity.net/files/gta-6/251975-iphone-18-pro-max-burgundy.html",
+  "data": "2026-12-30",
+  "autor": "MARNI MOD",
+  "kategoria": [
+   "Mods",
+   "Various mods"
+  ],
+  "opis": "iPhone 18 Pro Max (Burgundy) for GTA 6 Replaces the in-game phone with a burgundy iPhone 18 Pro Max. All apps, messages and calls continue to work as usual. Features: Detailed 3D model with a triple camera, burgundy metal frame and camera bar; ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/iphone-18-pro-max-burgundy-for-gta-6_1798567663_825403.webp"
+ },
+ "252063": {
+  "tytul": "Cyber Speedometer – Digital Vehicle HUD — Compact Digital Dashboard for GTA VI",
+  "link": "https://libertycity.net/files/gta-6/252063-cyber-speedometer-digital-vehicle-hud-compact-digital-dashboard-for-gta-vi.html",
+  "data": "2026-12-30",
+  "autor": "legal",
+  "kategoria": [
+   "Mods",
+   "Various mods"
+  ],
+  "opis": "The mod adds a compact digital dashboard to the bottom-right corner of the screen in GTA VI Story Mode. The display turns on automatically when you start the engine while in the driver’s seat: white digits cast a shadow during the day and glow pale b...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cyber-speedometer-digital-vehicle-hud_1798615846_609646.webp"
+ },
+ "252062": {
+  "tytul": "Volkswagen Golf R Mk7.5",
+  "link": "https://libertycity.net/files/gta-6/252062-volkswagen-golf-r-mk7-5.html",
+  "data": "2026-12-30",
+  "autor": "ZoomSass",
+  "kategoria": [
+   "Vehicles",
+   "Cars",
+   "Volkswagen"
+  ],
+  "opis": "A very slightly lowered three-door Volkswagen Golf R Mk7.5 with working details, replacing the Declasse Akane in GTA VI. It installs to the mods folder only and does not modify original game files. Key Features: LED daytime running lights, grille ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-golf-r-mk7-5_1798615564_64645.webp"
+ },
+ "252061": {
+  "tytul": "Back weapon unrecognized — disable weapon recognition on your back",
+  "link": "https://libertycity.net/files/gta-6/252061-back-weapon-unrecognized-disable-weapon.html",
+  "data": "2026-12-30",
+  "autor": "KUKRI",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Tired of having to drop your favorite weapons in the middle of a chase just to lose the cops? The SlungWeapon plugin solves this annoyance by preventing the weapon recognition indicator from appearing while your weapon is holstered on your back. It i...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/back-weapon-unrecognized-otkljuchenie_1798614894_504186.webp"
+ },
+ "252060": {
+  "tytul": "Adrenaline Plus — increase adrenaline shot carry limit to 20",
+  "link": "https://libertycity.net/files/gta-6/252060-adrenaline-plus-increase-adrenaline.html",
+  "data": "2026-12-30",
+  "autor": "OfficerDoofy",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Only three shots of adrenaline fit in vanilla GTA VI, and you cannot even buy more. Adrenaline Plus raises the carry limit up to 20 shots (configurable up to 99) so every one you find counts. Key Features: Carry up to 20 shots of adrenaline instea...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/adrenaline-plus-uvelichenie-limita_1798614726_642474.webp"
+ },
+ "252059": {
+  "tytul": "Trunk Plus — increase trunk capacity for ammo packs, armor vests, and explosives",
+  "link": "https://libertycity.net/files/gta-6/252059-trunk-plus-increase-trunk-capacity-for.html",
+  "data": "2026-12-30",
+  "autor": "OfficerDoofy",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Only 3 ammo packs, 3 body armor vests, and 3 explosives packs fit in your trunk in vanilla GTA VI. Trunk Plus raises this limit to 10 of each (configurable up to 99) so you stay ready for the next fight. Key Features: Store 10 ammo packs in the tr...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trunk-plus-uvelichenie-vmestimosti_1798614297_472152.webp"
+ },
+ "252058": {
+  "tytul": "AutoMute – Mute on Alt-Tab — automatically mute GTA VI when unfocused",
+  "link": "https://libertycity.net/files/gta-6/252058-automute-mute-on-alt-tab-automatically.html",
+  "data": "2026-12-30",
+  "autor": "yawg",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Automatically mutes GTA VI when you Alt-Tab, minimize the game, or click onto another monitor, and restores audio automatically when you return. Ideal for watching videos, taking calls, or browsing without background game audio. Key Features: Auto...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/automute-mute-on-alt-tab_1798613909_676867.webp"
+ },
+ "252057": {
+  "tytul": "Mercedes-AMG A 45 S 4MATIC+",
+  "link": "https://libertycity.net/files/gta-6/252057-mercedes-amg-a-45-s-4matic.html",
+  "data": "2026-12-30",
+  "autor": "kiki & zdix",
+  "kategoria": [
+   "Vehicles",
+   "Cars",
+   "Mercedes-Benz"
+  ],
+  "opis": "A real Mercedes-AMG A 45 S 4MATIC+ added to GTA VI as a standalone model: it does not replace any GTA 6 car and does not modify any game file. The mod is not finished yet, but it is available to play now. Key Features: 0 to 100 km/h in about 2 sec...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mercedes-amg-a-45-s-4matic_1798613551_223873.webp"
+ },
+ "252056": {
+  "tytul": "Volkswagen Golf VII R Stage 4",
+  "link": "https://libertycity.net/files/gta-6/252056-volkswagen-golf-vii-r-stage-4.html",
+  "data": "2026-12-30",
+  "autor": "kiki & zdix",
+  "kategoria": [
+   "Vehicles",
+   "Cars",
+   "Volkswagen"
+  ],
+  "opis": "An ultra-realistic Volkswagen Golf VII R Stage 4 for GTA VI on PC by kiki. Features a full 3D model, animated dynamic lights, a realistic engine sound with gear changes, and exhaust pops, bangs, and flames. Key Features: Full 3D model of the Golf ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-golf-vii-r-stage-4_1798613373_175229.webp"
+ },
+ "252054": {
+  "tytul": "The Cut — robbery cycle and paying Méndez every 20 minutes",
+  "link": "https://libertycity.net/files/gta-6/252054-the-cut-robbery-cycle-and-paying-mndez.html",
+  "data": "2026-12-30",
+  "autor": "Maxx",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Captain Aldo Méndez, the corrupt cop, owns you now. Every 20 minutes he takes 50% of all your money (cash and bank, at least $10,000). If you cannot pay, he takes what you have and calls his cops to relentlessly chase you for 10 minutes with 5 stars....",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-cut-cikl-ograblenijj-i-vyplaty_1798613144_131341.webp"
+ },
+ "252053": {
+  "tytul": "Unlimited BuckMe Capacity — raise the BuckMe checking limit to $2,147,483,647",
+  "link": "https://libertycity.net/files/gta-6/252053-unlimited-buckme-capacity-raise-the.html",
+  "data": "2026-12-30",
+  "autor": "p0nx77",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Raises your BuckMe checking account limit in GTA VI to $2,147,483,647 ($2B). It applies automatically when your save loads, as soon as BuckMe becomes available in Chapter 1. Key Features: Raises the BuckMe checking limit to $2,147,483,647. Appli...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unlimited-buckme-capacity-uvelichenie_1798612937_423115.webp"
+ },
+ "252051": {
+  "tytul": "Trunk Anywhere — remote vehicle trunk loadout wheel on foot",
+  "link": "https://libertycity.net/files/gta-6/252051-trunk-anywhere-remote-vehicle-trunk.html",
+  "data": "2026-12-30",
+  "autor": "p0nx77",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Left your rifle in the car three blocks back? Trunk Anywhere lets you hold Tab (or LB / L1) on foot to open your car’s loadout wheel, pick your gear, release, and keep moving. Full keyboard/mouse and controller support included. Key Features: Smar...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trunk-anywhere-dostup-k-bagazhniku-i_1798612834_109102.webp"
+ },
+ "251605": {
+  "tytul": "FieldKit",
+  "link": "https://libertycity.net/files/gta-6/251605-fieldkit.html",
+  "data": "2026-12-27",
+  "autor": "choppywee",
+  "kategoria": [
+   "Programs",
+   "Mod Menus and Trainers"
+  ],
+  "opis": "Beta Launcher (install and play normally no real change yet.) added a sound track some vibes while playing :) of course can turn off or on. FieldKit v2.4.2 — Zombie Defense Update NEW FEATURE — ZOMBIE DEFENSE Introduced a fully playable, repeatabl...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/field-kit-v1-0-9c_1798330731_136637.webp"
+ },
+ "252050": {
+  "tytul": "Mouse Fly for Tequila — fly planes, helicopters, and drones with your mouse",
+  "link": "https://libertycity.net/files/gta-6/252050-mouse-fly-for-tequila-fly-planes.html",
+  "data": "2026-12-30",
+  "autor": "ondik55",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Fly planes, helicopters, and drones in GTA VI with your mouse acting as a real analog stick, so the game itself moves the elevator and ailerons. Built exclusively for the Tequila launcher (native engine) with VISE. Key Features: True analog stick ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mouse-fly-for-tequila-upravlenie_1798612672_261904.webp"
+ },
+ "252048": {
+  "tytul": "Fishing Leonida — expanded fishing, fish market, boat fleet, and commercial netting",
+  "link": "https://libertycity.net/files/gta-6/252048-fishing-leonida-expanded-fishing-fish.html",
+  "data": "2026-12-30",
+  "autor": "VamanosPest",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "A comprehensive single-player fishing mod for GTA VI. Start with a rod and a $50 cooler, fish the Keys, fill restaurant orders, buy and manage boats, and work your way up to running a commercial fishing vessel. Key Features — Fishing and Catch Manag...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fishing-leonida-rasshirennaja-rybalka_1798611078_481804.webp"
+ },
+ "252047": {
+  "tytul": "Digital Speedometer",
+  "link": "https://libertycity.net/files/gta-6/252047-digital-speedometer.html",
+  "data": "2026-12-30",
+  "autor": "deadsh",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "The digital speedometer appears in the bottom-right corner of the screen whenever you get into a car or onto a motorcycle. It displays your current speed in km/h, the selected gear and engine RPM. When the engine approaches the rev limiter, the indic...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/digital-speedometer-cifrovojj-spidometr_1798610635_186929.webp"
+ },
+ "252046": {
+  "tytul": "Unlocked Menu Framerate — smooth pause menu and map up to your screen's refresh rate",
+  "link": "https://libertycity.net/files/gta-6/252046-unlocked-menu-framerate-smooth-pause.html",
+  "data": "2026-12-30",
+  "autor": "FLIBZY",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "If you cap your framerate to keep the game steady, the pause menu and the map are stuck at that cap too. This mod lifts the limit while you are in the pause menu or the map so it rises up to your screen’s refresh rate, and restores your own limit aut...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unlocked-menu-framerate-razblokirovka_1798610511_995580.webp"
+ },
+ "252045": {
+  "tytul": "Total Traffic Controller — customize traffic density, vehicle types, and 39 extra vehicles",
+  "link": "https://libertycity.net/files/gta-6/252045-total-traffic-controller-customize.html",
+  "data": "2026-12-30",
+  "autor": "FLIBZY",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Total Traffic Controller lets you decide what drives around in GTA VI story mode: how busy the roads are, how much of each vehicle category spawns, and how often 39 extra vehicles that the game never puts in traffic by itself appear. Key Features: ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/total-traffic-controller-nastrojjka_1798611250_637472.webp"
+ },
+ "252044": {
+  "tytul": "Obsidian — Story Mode Mod Menu: Vehicles, Weapons, Player, World and Free Camera [ViceHook]",
+  "link": "https://libertycity.net/files/gta-6/252044-obsidian-story-mode-mod-menu-vehicles.html",
+  "data": "2026-12-30",
+  "autor": "PiToOTer",
+  "kategoria": [
+   "Programs",
+   "Mod Menus and Trainers"
+  ],
+  "opis": "Obsidian is a story mode mod menu for GTA 6 (GTA VI) on PC that runs on ViceHook . It puts vehicles, weapons, player settings, world controls and the camera into one menu. The menu is available in English, French and Russian. This is the first ver...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/obsidian-story-mode-mod-menu-vehicles_1798610358_98137.webp"
+ },
+ "252041": {
+  "tytul": "DroneLock – Freecam, Follow Drone, Camera Lock",
+  "link": "https://libertycity.net/files/gta-6/252041-dronelock-freecam-follow-drone-camera.html",
+  "data": "2026-12-30",
+  "autor": "Noxxon",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "A mod for GTA VI that lets you fly a free camera, have it follow you like a drone, and lock the shot while continuing to play. Key Features: Follow Drone: the camera travels with you while you frame the shot. Camera Lock: locks the shot and retu...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dronelock-freecam-follow-drone-camera_1798611166_140514.webp"
+ },
+ "252040": {
+  "tytul": "RSC Rework: Improved Crashes & Deformation (Relative Speed Crumple)",
+  "link": "https://libertycity.net/files/gta-6/252040-rsc-rework-improved-crashes-deformation.html",
+  "data": "2026-12-30",
+  "autor": "LoronsoDev, Kainey",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "RSC Rework is a reworked version of the RelativeSpeedCrumple plugin for GTA VI. It changes the vehicle damage system by introducing a new method of calculating crash severity. Damage is now based on EBS (Equivalent Barrier Speed) — the speed at w...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rsc-rework-uluchshennye-stolknovenija-i_1798609944_937242.webp"
+ },
+ "252039": {
+  "tytul": "Porsche 911 GT3 R (992)",
+  "link": "https://libertycity.net/files/gta-6/252039-porsche-911-gt3-r-992.html",
+  "data": "2026-12-30",
+  "autor": "LeonidaModular",
+  "kategoria": [
+   "Vehicles",
+   "Cars",
+   "Porsche"
+  ],
+  "opis": "The Porsche 911 GT3 R (992) is a racing car developed for endurance competitions and circuit racing. Based on the 992 generation, it features aggressive aerodynamics, a wide body and a large rear wing that emphasize its track-focused design. This a...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/porsche-911-gt3-r-992_1798609394_824890.webp"
+ },
+ "251376": {
+  "tytul": "AppHole Mod Pack 2.1.5 [Vodka, Vodka Continued, LMB, Tequila, Mandy, Anachronic, VISE]",
+  "link": "https://libertycity.net/files/gta-6/251376-apphole-mod-pack-2.1.5-vodka-vodka-continued-lmb-tequila-mandy-anachronic-vise.html",
+  "data": "2026-12-25",
+  "autor": "MaddaFakkUh",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "AppHole Mod Pack 2.1.5 for GTA 6 PC [Vodka, VISE] Turn your in-game phone into a mod hub. Install apps through AppHole, queue songs in Leonify, rent a jet, call in an air strike or furnish your latest property. The Windows installer offers 19 option...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798255895_263539.webp"
+ },
+ "252032": {
+  "tytul": "Refuel Mod — Fill Up at Gas Pumps with a Real Hose, Nozzle and Opening Fuel Flaps on 94 Cars [VISE]",
+  "link": "https://libertycity.net/files/gta-6/252032-refuel-mod-fill-up-at-gas-pumps-with-a.html",
+  "data": "2026-12-30",
+  "autor": "robin00795",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Refuel Mod is a refuelling mod for the PC version of GTA 6 (GTA VI): take the nozzle at a gas pump, pull the hose, open the fuel flap and fill up your car. It is a plugin for the VISE mod loader and runs on game version 1.0.2.1. Features Works ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/refuel-mod-fill-up-at-gas-pumps-with-a_1798603398_827278.webp"
+ },
+ "252031": {
+  "tytul": "Minimap Blips — Police, Enemy, Armed Civilian and Pedestrian Blips on the Radar and Map [VISE]",
+  "link": "https://libertycity.net/files/gta-6/252031-minimap-blips-police-enemy-armed.html",
+  "data": "2026-12-30",
+  "autor": "lethaltoast",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Minimap Blips is a GTA 6 (GTA VI) mod that brings back coloured blips for the people around you on the radar and the Pause Map: police, enemies, armed civilians, story characters and ordinary pedestrians. The dots are drawn only on the minimap and ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/minimap-blips-police-enemy-armed_1798603379_994159.webp"
+ },
+ "252030": {
+  "tytul": "Live Leonida Weather — Real-World Weather of a Real City in the Game [VISE, Kerosene]",
+  "link": "https://libertycity.net/files/gta-6/252030-live-leonida-weather-real-world-weather.html",
+  "data": "2026-12-30",
+  "autor": "vv7r",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Live Leonida Weather is a GTA 6 (GTA VI) plugin that brings the real weather of a real city (Miami by default) into the game: sun, clouds, fog, rain or a thunderstorm, with a smooth change from one to the next. The data comes from the free Open-Met...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/live-leonida-weather-real-world-weather_1798603364_648284.webp"
+ },
+ "251648": {
+  "tytul": "CarryAll",
+  "link": "https://libertycity.net/files/gta-6/251648-carryall.html",
+  "data": "2026-12-27",
+  "autor": "mrbolton93",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Your bag should be more than a place to keep loot. CarryAll is a single-player GTA VI mod that lets you hide a long gun in the duffel bag on your back. Press one button and the gun disappears from view. Press it again and the same gun is back in...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carryall_1798530493_433389.webp"
+ },
+ "252021": {
+  "tytul": "Leonida Modular v1.3.2",
+  "link": "https://libertycity.net/files/gta-6/252021-leonida-modular-v1-3-2.html",
+  "data": "2026-12-30",
+  "autor": "Yanni Linares",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Leonida Modular is the central control menu for the entire Leonida mod ecosystem. It loads scripts and plugins from other mods and brings their features together in a single interface accessible directly in-game. Features: Player — manage characte...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-modular-1-3-2-vodka_1798591498_642553.webp"
+ },
+ "252004": {
+  "tytul": "Cavalo Redemption VI v0.8.3",
+  "link": "https://libertycity.net/files/gta-6/252004-cavalo-redemption-vi-v0-8-3.html",
+  "data": "2026-12-30",
+  "autor": "chinagolpista666",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Cavalo Redemption VI v0.8.3 for GTA 6 This mod adds a horse-riding system inspired by Red Dead Redemption 2 to GTA 6. Call your horse, mount up, gallop across the map, or have it follow you on foot. The rider's movements respond to the horse�...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cavalo-redemption-vi_1798577573_747449.webp"
+ },
+ "251175": {
+  "tytul": "Extras Menu — Additional Mod Settings Menu for GTA 6",
+  "link": "https://libertycity.net/files/gta-6/251175-extras-menu-additional-mod-settings.html",
+  "data": "2026-12-23",
+  "autor": "Vause",
+  "kategoria": [
+   "Programs",
+   "Mod Menus and Trainers"
+  ],
+  "opis": "New in 1.0.2: Works with VISE 1.2: the Extras entry no longer disappears. Restore All: the game asks first, and that is now the only question (no more double popup). Extras Menu makes it easier to configure several GTA VI modifications withou...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extras-menu-dopolnitelnoe-menju_1798058464_775387.webp"
+ },
+ "249719": {
+  "tytul": "Vice Custom - PS5, Xbox, Vodka, Victory, & Whiplash GTA 6 Save Editor",
+  "link": "https://libertycity.net/files/gta-6/249719-vice-custom-ps5-xbox-vodka-victory.html",
+  "data": "2026-12-12",
+  "autor": "Nexus Risen",
+  "kategoria": [
+   "Programs",
+   "Parameter editing"
+  ],
+  "opis": "Vice Custom is a free, open-source GTA VI story save editor for PlayStation 5, Xbox Series X|S, VODKA, VIctory, and Whiplash. It runs natively on Windows, macOS, and Linux, checks your save structure before exporting, automatically keeps pre-edit bac...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-custom-ps5-xbox-vodka-victory_1798387110_501590.webp"
+ },
+ "251978": {
+  "tytul": "Persistent Buffs",
+  "link": "https://libertycity.net/files/gta-6/251978-persistent-buffs.html",
+  "data": "2026-12-30",
+  "autor": "fanvora",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "This mod keeps your three buffs—health, stamina, and focus—between game launches. When the game saves, the mod notes which buffs Jason and Lucia have. When you load that same save, it turns exactly those buffs back on. Features: Health, stamina, ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/persistent-buffs_1798568271_659633.webp"
+ },
+ "251444": {
+  "tytul": "Vice Harbor Butcher — A Dexter-Inspired Mod: M99, Dismembering, Bags, Evidence and Disposal at Sea [NO VISE] (Pre-Alpha)",
+  "link": "https://libertycity.net/files/gta-6/251444-vice-harbor-butcher-a-dexter-inspired.html",
+  "data": "2026-12-26",
+  "autor": "SumoNoir",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Vice Harbor Butcher is a fan-made GTA 6 mod inspired by Dexter. You play as Jason, a man with a dark hobby and one rule: leave no traces. The mod runs on its own, VISE is not needed since version 1.1.0. This is pre-alpha 1.1.0: the mechanics are in,...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ee38227a15835ed2237e75a6856bb98f.webp"
+ },
  "251973": {
   "tytul": "Driver Neck: First Person Head Movement",
   "link": "https://libertycity.net/files/gta-6/251973-driver-neck-first-person-head-movement.html",
@@ -71,18 +639,6 @@
   "opis": "RAW is a physics mod for GTA 6 that changes only what is really worth changing , and it grows step by step. Right now it covers headshots and shotguns : after a fatal headshot, the muscles go limp and the body collapses under its own weight, withou...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/raw-physics-based-on-live-leak-1-2-3_1798591673_134117.webp"
  },
- "251605": {
-  "tytul": "FieldKit",
-  "link": "https://libertycity.net/files/gta-6/251605-fieldkit.html",
-  "data": "2026-12-27",
-  "autor": "choppywee",
-  "kategoria": [
-   "Programs",
-   "Mod Menus and Trainers"
-  ],
-  "opis": "2.3.1 fixes FieldKit 2.1.1 — Farm Supply Management + Korean localization The farm supply purchasing fix has been implemented. How to supply your farmers Open Base of Operations → Farm . Press the context button — right mouse butt...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/field-kit-v1-0-9c_1798330731_136637.webp"
- },
  "250930": {
   "tytul": "SuperGTA",
   "link": "https://libertycity.net/files/gta-6/250930-supergta.html",
@@ -128,7 +684,7 @@
    "Mods",
    "Scripts"
   ],
-  "opis": "Minimalist Speedometer is a small speedometer for GTA 6 (GTA VI) on the Xbox Series X PC build (version 1.0.2.1): while you drive, a speed ring in miles per hour appears in the bottom right corner of the minimap. When you go faster than the road al...",
+  "opis": "Minimalist Speedometer is a small speedometer for GTA 6 (GTA VI) on the Xbox Series X PC build (version 1.0.2.1): while you drive, a speed ring in miles per hour or, since 0.5.0, in kilometres per hour appears in the bottom right corner of the mini...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/minimalist-speedometer-speed-ring-on_1798588745_82849.webp"
  },
  "251471": {
@@ -154,18 +710,6 @@
   ],
   "opis": "A simple script that helps you keep track of speed limits in the game. The concept is inspired by the \"Sorryofficer\" mod, in which police could issue fines for speeding. Since road signs are easy to miss, this script adds a HUD element—a sp...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/speedlimit_1798440696_888119.webp"
- },
- "249719": {
-  "tytul": "Vice Custom - PS5, Xbox, Vodka, Victory, & Whiplash GTA 6 Save Editor",
-  "link": "https://libertycity.net/files/gta-6/249719-vice-custom-ps5-xbox-vodka-victory.html",
-  "data": "2026-12-12",
-  "autor": "Nexus Risen",
-  "kategoria": [
-   "Programs",
-   "Parameter editing"
-  ],
-  "opis": "Vice Custom is a free, open-source GTA VI story save editor for PlayStation 5, Xbox Series X|S, VODKA, VIctory, and Whiplash. It runs natively on Windows, macOS, and Linux, checks your save structure before exporting, automatically keeps pre-edit bac...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-custom-ps5-xbox-vodka-victory_1798387110_501590.webp"
  },
  "252005": {
   "tytul": "PortalWorks — GTA 6",
@@ -767,18 +1311,6 @@
   ],
   "opis": "CarSutra: Mod Shop gives you access to parts that are normally unavailable for your chosen vehicle model. Install components from other vehicles, or even put aircraft parts on cars, with a live visual preview as you browse. You pay in-game money for ...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carsutra-mod-shop_1798486956_418377.webp"
- },
- "251648": {
-  "tytul": "CarryAll",
-  "link": "https://libertycity.net/files/gta-6/251648-carryall.html",
-  "data": "2026-12-27",
-  "autor": "mrbolton93",
-  "kategoria": [
-   "Mods",
-   "Scripts"
-  ],
-  "opis": "Your bag should be more than a place to keep loot. CarryAll is a single-player GTA VI mod that lets you hide a long gun in the duffel bag on your back. Press one button and the gun disappears from view. Press it again and the same gun is back in...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carryall_1798530493_433389.webp"
  },
  "251877": {
   "tytul": "Palmtree — GTA 6 Archive and Modding Tool",
@@ -2237,18 +2769,6 @@
   "opis": "VI Re-Grade by OxidMods is a GTA VI Story Mode modification that lets you switch between five different colour grading presets directly in-game. It requires no ReShade, additional DLL files or modifications to the original game files. Each preset h...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-re-grade-pjat-variantov_1798403903_963188.webp"
  },
- "251714": {
-  "tytul": "Flitz – Ride-Hailing Job with Phone App",
-  "link": "https://libertycity.net/files/gta-6/251714-flitz-ride-hailing-job-with-phone-app.html",
-  "data": "2026-12-27",
-  "autor": "Nukkye",
-  "kategoria": [
-   "Mods",
-   "Scripts"
-  ],
-  "opis": "Flitz turns GTA VI into a ride-hailing driver simulator. Everything is managed through a dedicated app on the in-game phone, where you can accept ride requests, choose jobs, track your earnings and manage your driving business. The app, messages an...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flitz-rabota-voditelem-taksi-cherez_1798403303_771545.webp"
- },
  "251713": {
   "tytul": "Vice Drive QoL",
   "link": "https://libertycity.net/files/gta-6/251713-vice-drive-qol.html",
@@ -3423,18 +3943,6 @@
   "opis": "Principe Multivia 1200 [Add-On] is an adventure motorcycle designed for exploring the back roads and off-road routes of Leonida, based on the Ducati Multistrada 1200. The real Multistrada 1200 belongs to the adventure touring class, combining long-...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/principe-multivia-1200-add-on-based-on_1798286419_745820.webp"
  },
- "251376": {
-  "tytul": "AppHole Mod Pack [Vodka, VISE]",
-  "link": "https://libertycity.net/files/gta-6/251376-apphole-mod-pack-vodka-vise.html",
-  "data": "2026-12-25",
-  "autor": "MaddaFakkUh",
-  "kategoria": [
-   "Mods",
-   "Scripts"
-  ],
-  "opis": "AppHole Mod Pack for GTA 6: Phone Apps, Spotify-Style Radio, Jet Rental, Air Strikes, Jetpack & Crash Fixes [Vodka, VISE]. AppHole Mod Pack turns your in-game phone into a full mod hub for Vodka and Vodka Continued — complete with an on-phone ap...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798255895_263539.webp"
- },
  "251530": {
   "tytul": "Ducati Streetfighter V4 S [Replaces Lectro]",
   "link": "https://libertycity.net/files/gta-6/251530-ducati-streetfighter-v4-s-replaces.html",
@@ -4259,18 +4767,6 @@
   "opis": "Available for both VISE and ViceHook: download the archive for the loader you use. Install only one of them. Nosee Flash to Pass gives the fast lane in GTA VI real manners by making traffic, police and pedestrians react when you flash your headlight...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nosee-flash-to-pass-morganie-farami-i_1797714829_963188.webp"
  },
- "251444": {
-  "tytul": "Vice Harbor Butcher — A Dexter-Inspired Mod: M99, Dismembering, Bags, Evidence and Disposal at Sea [VISE] (Pre-Alpha)",
-  "link": "https://libertycity.net/files/gta-6/251444-vice-harbor-butcher-a-dexter-inspired.html",
-  "data": "2026-12-26",
-  "autor": "SumoNoir",
-  "kategoria": [
-   "Mods",
-   "Scripts"
-  ],
-  "opis": "Vice Harbor Butcher is a fan-made story mod for the PC build of GTA 6 (GTA VI) inspired by the TV series Dexter: you play as Jason, stalk a victim, put them to sleep with M99, dismember the body, pack the remains into bags, clean up the evidence an...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ee38227a15835ed2237e75a6856bb98f.webp"
- },
  "251443": {
   "tytul": "Modmee Director — In-Game Movie Editor: Record a Scene, Free Cameras, Cuts and MP4 Export with Sound [VISE] (Beta)",
   "link": "https://libertycity.net/files/gta-6/251443-modmee-director-in-game-movie-editor.html",
@@ -4378,18 +4874,6 @@
   ],
   "opis": "This mod lets you run your own cocaine lockup in GTA 6 Story Mode. Use the Vice City Businesses app on your phone to purchase one of four locations — Watson Bay, Balsero, Salton or Crosstown — then manage your operation through The Open Road laptop i...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mc-cocaine-lockup_1798129880_32993.webp"
- },
- "251391": {
-  "tytul": "KZIOX OS - New Phone",
-  "link": "https://libertycity.net/files/gta-6/251391-kziox-os-new-phone.html",
-  "data": "2026-12-25",
-  "autor": "Kziox",
-  "kategoria": [
-   "Mods",
-   "Scripts"
-  ],
-  "opis": "A new home screen for the in-game phone in GTA VI’s story mode. All game-related and mod-added apps are gathered in one place, featuring convenient sorting and customization options. Features: Automatically integrates apps from other mods. Mes...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-os-a-new-phone-for-gta-vi_1798211195_640652.webp"
  },
  "251401": {
   "tytul": "VX - Physics Based BloodWorks Mod",
@@ -4751,18 +5235,6 @@
   ],
   "opis": "This mod disables the Grand Theft Auto VI Criminal Profile in Singleplayer for Jason & Lucia. Features: Removes all Notifications Relating to the Criminal Profile Removes all Statistics & Mentions of the Criminal Profile Completely Disables ...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/disable-criminal-profile_1798094249_906295.webp"
- },
- "251300": {
-  "tytul": "Leonida Films: Adult Star Career (18+)",
-  "link": "https://libertycity.net/files/gta-6/251300-leonida-films-adult-star-career-18.html",
-  "data": "2026-12-25",
-  "autor": "Kziox",
-  "kategoria": [
-   "Mods",
-   "Scripts"
-  ],
-  "opis": "LEONIDA FILMS — PORN CAREER MOD (18+) by kziox | version 1.4 Start as a nobody and become Leonida's biggest porn star. Two new phone apps, five studios, twenty co-stars and a full awards night on stage. ADULTS ONLY. This mod is about the...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/a8ff18ab90d7837ab441004f4bc14711.webp"
  },
  "251368": {
   "tytul": "Police Bright Area Lights — Additional Lighting Around Police Sirens in GTA 6",
@@ -5933,18 +6405,6 @@
   ],
   "opis": "Audacity 6 Modloader (a6modloader.dll) is a fault-isolating mod loader and Rust SDK for GTA VI (build 1.0.2.1).It discovers managed mod packages in modsa6<id>, drives their per-frame tick, isolates faults (Rust panics and Windows access vio...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/audacity-6-modloader_1798052841_104847.webp"
- },
- "251175": {
-  "tytul": "Extras Menu — Additional Mod Settings Menu for GTA 6",
-  "link": "https://libertycity.net/files/gta-6/251175-extras-menu-additional-mod-settings.html",
-  "data": "2026-12-23",
-  "autor": "Vause",
-  "kategoria": [
-   "Programs",
-   "Mod Menus and Trainers"
-  ],
-  "opis": "Extras Menu makes it easier to configure several GTA VI modifications without manually editing TXT files. It adds a dedicated Extras entry to the pause menu. Selecting it opens the game's own Settings screen, with a separate tab for each suppo...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extras-menu-dopolnitelnoe-menju_1798058464_775387.webp"
  },
  "251174": {
   "tytul": "Vice Appetite — hunger and thirst system for story mode",
