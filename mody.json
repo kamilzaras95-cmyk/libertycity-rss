@@ -1,4 +1,604 @@
 {
+ "252169": {
+  "tytul": "Frosted Homes & Storage — 34 Homes and 10 Hangars, Garages for Cars, Boats and Planes, Furniture and a Mod Shop from the Phone [VIper]",
+  "link": "https://libertycity.net/files/gta-6/252169-frosted-homes-storage-34-homes-and-10.html",
+  "data": "2026-12-31",
+  "autor": "Frosty9999",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Frosted Homes & Storage is a property mod for story mode in the PC port of GTA 6 (GTA VI), built on VIper: homes to buy, garages for your cars, docks for boats, hangars for planes, furniture, a mod shop and a dashboard, all run from a single app on...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/frosted-homes-storage-34-homes-and-10_1798673694_436934.webp"
+ },
+ "252168": {
+  "tytul": "JaviMap — In-Game Map and Checklist: 5,246 Spots, Nearby Radar and One-Press GPS [ViceHook]",
+  "link": "https://libertycity.net/files/gta-6/252168-javimap-in-game-map-and-checklist-5246.html",
+  "data": "2026-12-31",
+  "autor": "ctform",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "JaviMap is an in-game interactive map and checklist for the PC version of GTA 6 (GTA VI): a panel over Story Mode with every random event, easter egg, collectible and activity in Leonida, search, and a GPS waypoint in one press. It is an .asi plugi...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/javimap-in-game-map-and-checklist-5246_1798673651_135932.webp"
+ },
+ "251484": {
+  "tytul": "Soul Swapper",
+  "link": "https://libertycity.net/files/gta-6/251484-soul-swapper.html",
+  "data": "2026-12-26",
+  "autor": "RamenBoi33",
+  "kategoria": [
+   "Skins",
+   "Character changing"
+  ],
+  "opis": "Soul Swapper lets you give Lucia the head, face, body and skin of other women in the game, and now Jason those of other men. Hair, makeup and clothing are still handled through the game's own salons and shops. The mod expands the game's cus...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/607830a6f6bdb86dd605cc4fd876ac14.webp"
+ },
+ "252065": {
+  "tytul": "KZIOX Real 3.3.1",
+  "link": "https://libertycity.net/files/gta-6/252065-kziox-real-3-3-1.html",
+  "data": "2026-12-30",
+  "autor": "Kziox",
+  "kategoria": [
+   "Mods",
+   "Graphic mods"
+  ],
+  "opis": "KZIOX REAL 3.3.1 by Kziox GTA VI that looks like real life. Real light for the whole day, a small AI that works on the picture while you play, new roads, grass and sand, and a chest camera that feels like watching body cam footage. NEW IN 3.3.1 - F...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-2_1798658942_713896.webp"
+ },
+ "252141": {
+  "tytul": "Wildlife Companion — Combat Pets and Bag Carrying",
+  "link": "https://libertycity.net/files/gta-6/252141-wildlife-companion-combat-pets-and-bag.html",
+  "data": "2026-12-31",
+  "autor": "Chelik1, HokH",
+  "kategoria": [
+   "Mods",
+   "Various mods"
+  ],
+  "opis": "Wildlife Companion — Combat Pets and Bag Carrying for GTA 6 Tame animals and turn them into loyal companions that can fight hostile NPCs and carry dropped in-game bags with their contents. Dogs, cats, pigs, alligators and many other animals can acco...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wildlife-companion_1798663383_211871.webp"
+ },
+ "252122": {
+  "tytul": "Native Keyboard & Mouse Support",
+  "link": "https://libertycity.net/files/gta-6/252122-native-keyboard-mouse-support.html",
+  "data": "2026-12-31",
+  "autor": "fyrlin",
+  "kategoria": [
+   "Mods",
+   "Various mods"
+  ],
+  "opis": "Native Keyboard & Mouse Support for GTA 6 (PS5) This mod adds keyboard and mouse support to GTA 6 on PlayStation 5, bringing the controls closer to the familiar PC experience. It features mouse aiming, integrated keyboard and mouse button prompts, a...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinput_1798654126_568325.webp"
+ },
+ "252103": {
+  "tytul": "BBC Continued 1.0.2",
+  "link": "https://libertycity.net/files/gta-6/252103-bbc-continued-1-0-2.html",
+  "data": "2026-12-31",
+  "autor": "C1yHAX, c0d1ngf1eber",
+  "kategoria": [
+   "Mods",
+   "Various mods"
+  ],
+  "opis": "BBC Continued brings together ten mods for GTA 6 single-player on PC. Choose your favourites through the included launcher or open Pause → Mod Settings while playing. Take a long drive through Vice City in first person, listen to your own music on th...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/5d2bc49cfed82117268a613e84304d66.webp"
+ },
+ "252147": {
+  "tytul": "YouRust Radio",
+  "link": "https://libertycity.net/files/gta-6/252147-yourust-radio.html",
+  "data": "2026-12-31",
+  "autor": "XxIVANFOREVERxX",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "YouRust Radio for GTA 6 This mod adds YouRust to the in-game radio in GTA 6 on PC, allowing you to play your YouTube Music library directly through your vehicle's stereo. Playback is handled by YouRust, a lightweight desktop client written in R...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yourust-radio_1798662330_446046.webp"
+ },
+ "252163": {
+  "tytul": "Outlaw – Bulletproof Glass, Burst-Proof Tyres & Reinforced Car",
+  "link": "https://libertycity.net/files/gta-6/252163-outlaw-bulletproof-glass-burst-proof.html",
+  "data": "2026-12-31",
+  "autor": "hazedelkfar",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "OUTLAW Plate Armor is a GTA 6 mod that turns any vehicle with an OUTLAW license plate into a tougher ride for your criminal activities. Once the plate is installed, the vehicle gains increased damage resistance, bulletproof windows and burst-proof ty...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/outlaw-vitres-blindes-pneus-pare-balles_1798672165_648992.webp"
+ },
+ "252150": {
+  "tytul": "Ghost Rider Bikes",
+  "link": "https://libertycity.net/files/gta-6/252150-ghost-rider-bikes.html",
+  "data": "2026-12-31",
+  "autor": "tickleythings",
+  "kategoria": [
+   "Mods",
+   "Various mods"
+  ],
+  "opis": "Ghost Rider Bikes transforms your GTA 6 motorcycle into a hellish machine inspired by Ghost Rider. Flaming wheels leave burning trails on the road, while powerful jumps, directional boosts and enhanced stunts let you pull off spectacular rides. Feat...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ghost-rider-bikes_1798664306_918622.webp"
+ },
+ "252023": {
+  "tytul": "One-Handed on Demand",
+  "link": "https://libertycity.net/files/gta-6/252023-one-handed-on-demand.html",
+  "data": "2026-12-30",
+  "autor": "Aci",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "One-Handed on Demand is a GTA 6 mod that lets you freely switch between one-handed and two-handed weapon handling. It only changes the visual position of the character's hands and weapon, without affecting weapon stats, shooting mechanics or any...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/one-handed-on-demand_1798665120_257274.webp"
+ },
+ "252101": {
+  "tytul": "JojoSwap",
+  "link": "https://libertycity.net/files/gta-6/252101-jojoswap.html",
+  "data": "2026-12-31",
+  "autor": "5ylens",
+  "kategoria": [
+   "Skins",
+   "Character changing"
+  ],
+  "opis": "JoJo Swap is a GTA 6 mod that replaces Jason with Jotaro Kujo and Lucia with DIO Brando from JoJo’s Bizarre Adventure. The character models and voices are taken from All Star Battle R and Eyes of Heaven. They speak Japanese with English subtitles. O...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/jojoswap_1798641873_704697.webp"
+ },
+ "251796": {
+  "tytul": "Russian Vice City (v1.5.2) — Living AI Radio for GTA VI (all players, no VPN • .exe)",
+  "link": "https://libertycity.net/files/gta-6/251796-russian-vice-city-v1.5.2-living-ai-radio-for-gta-vi-all-players-no-vpn-.exe.html",
+  "data": "2026-12-28",
+  "autor": "GabbyBoss",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "The mod adds live Russian hosts to GTA VI radio broadcasts on top of your regular music. It works with Yandex Music, Spotify, VK Music, YouTube Music, Apple Music, SoundCloud, AIMP, foobar2000, VLC, and any browser on Windows. What’s new in v1.5.2: ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/russkijj-vajjs-siti-v1-5-zhivoe-ii_1798571868_761191.webp"
+ },
+ "252100": {
+  "tytul": "Vehicle Garland",
+  "link": "https://libertycity.net/files/gta-6/252100-vehicle-garland.html",
+  "data": "2026-12-31",
+  "autor": "nenzzz1",
+  "kategoria": [
+   "Mods",
+   "Various mods"
+  ],
+  "opis": "Vehicle Garland is a GTA 6 mod that adds a multicoloured light garland around the exterior outline of your vehicle. Give your ride a festive RGB glow! The mod places numerous coloured light sources along the sides, roof, front and rear of the vehicle...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vehicle-garland_1798641786_879618.webp"
+ },
+ "252160": {
+  "tytul": "Leonida Fuel — Refuel Boats, Helicopters and Planes",
+  "link": "https://libertycity.net/files/gta-6/252160-leonida-fuel-refuel-boats-helicopters.html",
+  "data": "2026-12-31",
+  "autor": "Parad0x101",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Leonida Fuel adds paid refuelling for helicopters, planes and boats to GTA 6 Story Mode, making fuel management an important part of gameplay. A full aircraft tank lasts approximately 30 minutes at cruising speed. Features: Fuel trucks at airfield...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-fuel-refuel-boats-helicopters_1798669482_974355.webp"
+ },
+ "252093": {
+  "tytul": "Wallpapers Expanded",
+  "link": "https://libertycity.net/files/gta-6/252093-wallpapers-expanded.html",
+  "data": "2026-12-31",
+  "autor": "Nexomorph",
+  "kategoria": [
+   "Mods",
+   "Various mods"
+  ],
+  "opis": "Wallpapers Expanded is a GTA 6 mod that lets you use your own pictures and animated GIFs as in-game phone wallpapers. It adds a dedicated app to the phone, allowing you to select an image and apply it instantly. Features: Animated GIF support on t...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wallpapers-expanded_1798636391_168877.webp"
+ },
+ "252098": {
+  "tytul": "Build You Own Mission",
+  "link": "https://libertycity.net/files/gta-6/252098-build-you-own-mission.html",
+  "data": "2026-12-31",
+  "autor": "Ameeer Mahdi",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Story Mode. Press HOME to create objectives, add characters and vehicles, then play your mission with map markers, dialogue, checkpoints and a payout at the end. Link missions into complete storylines and share them as files. Important: The mod is i...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/build-you-own-mission_1798640981_675749.webp"
+ },
+ "252092": {
+  "tytul": "Enhanced Airliners — Aircraft Crash and Destruction Overhaul",
+  "link": "https://libertycity.net/files/gta-6/252092-enhanced-airliners-aircraft-crash-and.html",
+  "data": "2026-12-31",
+  "autor": "Howardtw",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Enhanced Airliners — Aircraft Crash and Destruction Overhaul for GTA 6 A major overhaul of passenger airliner and small jet crashes in GTA 6. Instead of a brief explosion, aircraft burn for several minutes with large flames and thick black smoke. Th...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/enhanced-airliners-realistic-crashes_1798634752_568575.webp"
+ },
+ "251162": {
+  "tytul": "WAiNK Scanner, Scooter Bros & Weapon Stats",
+  "link": "https://libertycity.net/files/gta-6/251162-waink-scanner-scooter-bros-weapon-stats.html",
+  "data": "2026-12-23",
+  "autor": "Says24",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Extends the native WAiNK vehicle scanner, Pay ‘n’ Spray, Scooter Bros, and Y Hotel vehicle panels, and adds weapon stat comparisons. All features work directly through the game’s built-in UI. Features Instant WAiNK vehicle stats: Unlocks all 3 n...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/waink-scanner-scooter-bros-weapon-stats_1798670055_911939.webp"
+ },
+ "251956": {
+  "tytul": "Protocol: Burnout — FFB Wheel Control",
+  "link": "https://libertycity.net/files/gta-6/251956-protocol-burnout-ffb-wheel-control.html",
+  "data": "2026-12-30",
+  "autor": "fbx",
+  "kategoria": [
+   "Mods",
+   "Various mods"
+  ],
+  "opis": "Protocol: Burnout combines racing wheel support, force feedback, camera tools and adjustable mirrors in one standalone plugin. It offers flexible vehicle control settings, several predefined driving modes and the ability to save custom configurations...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/protocol-burnout-ffb-wheel-control_1798669462_186059.webp"
+ },
+ "252159": {
+  "tytul": "VITube — YouTube Music Radio Station, In-Game Phone App and Control From Your Phone [ViceHook]",
+  "link": "https://libertycity.net/files/gta-6/252159-vitube-youtube-music-radio-station-in.html",
+  "data": "2026-12-31",
+  "autor": "WamanaDev",
+  "kategoria": [
+   "Mods",
+   "New sounds"
+  ],
+  "opis": "VITube is a radio station for the PC version of GTA 6 (GTA VI) that plays your YouTube Music in the car, on headphones and on the radios placed around the world. You pick the music on the in-game phone, with a controller or from your real phone. Th...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vitube-youtube-music-radio-station-in_1798668884_945521.webp"
+ },
+ "251682": {
+  "tytul": "Ayla Speedometers - Day & Night [VISE only]",
+  "link": "https://libertycity.net/files/gta-6/251682-ayla-speedometers-day-night-vise-only.html",
+  "data": "2026-12-27",
+  "autor": "Евгений Шитин",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Ayla adds 11 speedometers to GTA VI. Pick a default for everyday driving, give your favorite sports car a gauge of its own, and watch the backlighting fade in at dusk. Ayla remembers your choice for every vehicle of the same model. What's new ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ayla-speedometers-day-night-vise-only_1798388177_181297.webp"
+ },
+ "252004": {
+  "tytul": "Cavalo Redemption VI v0.8.3",
+  "link": "https://libertycity.net/files/gta-6/252004-cavalo-redemption-vi-v0-8-3.html",
+  "data": "2026-12-30",
+  "autor": "chinagolpista666",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Cavalo Redemption VI v0.8.3 for GTA 6 This mod adds a horse-riding system inspired by Red Dead Redemption 2 to GTA 6. Call your horse, mount up, gallop across the map, or have it follow you on foot. The rider's movements respond to the horse�...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cavalo-redemption-vi_1798577573_747449.webp"
+ },
+ "252156": {
+  "tytul": "QualyExhaustBoost — More Aggressive Native Exhaust Sound, Pops and Flames for Aftermarket Exhausts [VISE]",
+  "link": "https://libertycity.net/files/gta-6/252156-qualyexhaustboost-more-aggressive.html",
+  "data": "2026-12-31",
+  "autor": "oQualy",
+  "kategoria": [
+   "Mods",
+   "New sounds"
+  ],
+  "opis": "QualyExhaustBoost is an exhaust sound and effects mod for the PC build of GTA 6 (GTA VI) that runs as a VISE plugin. It does not swap in outside recordings: it boosts the original exhaust sound, so cars and motorcycles with a sport exhaust upgrad...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/qualyexhaustboost-more-aggressive_1798668128_695433.webp"
+ },
+ "251605": {
+  "tytul": "FieldKit",
+  "link": "https://libertycity.net/files/gta-6/251605-fieldkit.html",
+  "data": "2026-12-27",
+  "autor": "choppywee",
+  "kategoria": [
+   "Programs",
+   "Mod Menus and Trainers"
+  ],
+  "opis": "FIELDKIT RPG — V2.6.4 Cumulative Update Since V2.4.2 This update significantly expands FieldKit's RPG progression, live inventory, equipment management, combat mechanics, controller accessibility, and ammunition logistics. Existing settlement, ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/field-kit-v1-0-9c_1798330731_136637.webp"
+ },
+ "252146": {
+  "tytul": "Whispers — Text Message Leads to Collectibles on the In-Game Phone, 2,474 Riddles from Ten Contacts [VISE, phone-kit]",
+  "link": "https://libertycity.net/files/gta-6/252146-whispers-text-message-leads-to.html",
+  "data": "2026-12-30",
+  "autor": "JGtm",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Whispers is a GTA 6 (GTA VI) mod where people in the know text Jason and Lucia on the in-game phone about things hidden around Leonida. Each lead is a riddle, not a waypoint: you get a few lines and a search area on the map, then you go look. If yo...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/whispers-text-message-leads-to_1798661340_935989.webp"
+ },
+ "252016": {
+  "tytul": "Anything Goes v1.1.1 — Keep Police Vehicles and Taxis",
+  "link": "https://libertycity.net/files/gta-6/252016-anything-goes-v1-1-1-keep-police.html",
+  "data": "2026-12-30",
+  "autor": "0KZ00MER",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Anything Goes v1.1.1 — Keep Police Vehicles and Taxis for GTA 6 No restrictions — almost any vehicle is yours to keep! Steal a police vehicle or taxi, register it at Moses' garage, and make it your own. Scooter Bros will deliver it while preser...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/anything-goes-keep-police-cars-and-taxis_1798586186_445923.webp"
+ },
+ "252145": {
+  "tytul": "Skindicate — Your Own Tattoos for Lucia and Jason: Drop a Picture in a Folder and Drag It onto the Body [VISE]",
+  "link": "https://libertycity.net/files/gta-6/252145-skindicate-your-own-tattoos-for-lucia.html",
+  "data": "2026-12-30",
+  "autor": "reyjendiz",
+  "kategoria": [
+   "Skins",
+   "Character changing"
+  ],
+  "opis": "Skindicate is a GTA 6 (GTA VI) mod that puts your own tattoos on Lucia and Jason. PC build 1.0.2.1, single player, running on the VISE mod loader. Drop a picture into a folder, press T in the game and drag it onto the body. Features Any pictu...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/skindicate-your-own-tattoos-for-lucia_1798661306_751223.webp"
+ },
+ "252144": {
+  "tytul": "Derestricted — Faster E-Bikes and Electric Scooter with the Speed Limiter Removed [VISE]",
+  "link": "https://libertycity.net/files/gta-6/252144-derestricted-faster-e-bikes-and.html",
+  "data": "2026-12-30",
+  "autor": "Dr1mS",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Derestricted is a GTA 6 (GTA VI) script that takes the speed limiter off the electric scooter and the e-bikes. Get on and ride: there is no menu, no key and nothing on the screen. It runs on PC build 1.0.2.1 in story mode and needs a launcher with ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/derestricted-faster-e-bikes-and_1798661280_572650.webp"
+ },
+ "252140": {
+  "tytul": "Shorter Skirts — Adjustable Shorter, Closer-Fitting Pleated Mini Skirt for Lucia [ViceHook]",
+  "link": "https://libertycity.net/files/gta-6/252140-shorter-skirts-adjustable-shorter.html",
+  "data": "2026-12-30",
+  "autor": "relevant3131",
+  "kategoria": [
+   "Skins",
+   "New clothes"
+  ],
+  "opis": "Shorter Skirts is a free mod for GTA 6 (GTA VI) Story Mode on PC that makes Lucia's Pleated Mini Skirt shorter and closer at the hem. You choose how much, in all nine of its colours. It works with Outfit and Body Manager by the same author, ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1e91a7975c8905bf58151a36103612ed.webp"
+ },
+ "252139": {
+  "tytul": "NO RUBBERBANDING — Fair Races Without Rubberband Boosts for Rivals, Set Up from the Pause Menu [VISE]",
+  "link": "https://libertycity.net/files/gta-6/252139-no-rubberbanding-fair-races-without.html",
+  "data": "2026-12-30",
+  "autor": "Hotline (H0TL1N3-hub)",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "NO RUBBERBANDING is an ASI plugin for VISE that makes races in GTA 6 (GTA VI) on PC fair. When you lead, the game gives the cars behind you extra engine power and grip until they catch up; when you fall behind, the leaders slow down and wait. The...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-rubberbanding-fair-races-without_1798658871_774440.webp"
+ },
+ "252138": {
+  "tytul": "Vice Mobile — Smartphone Store with an iPhone 7 Plus, Galaxy S23 Ultra and Pixel 8 Pro and Custom Phone UIs [VISE]",
+  "link": "https://libertycity.net/files/gta-6/252138-vice-mobile-smartphone-store-with-an.html",
+  "data": "2026-12-30",
+  "autor": "Ziggra4 (ziggra4-ops)",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Vice Mobile is a mod for GTA 6 (GTA VI) on PC under VISE that replaces the single stock phone with a multi-smartphone system and an isolated first-person storefront. Walk into any electronics or pawn shop in Vice City, hold R next to the headph...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-mobile-smartphone-store-with-an_1798658838_629081.webp"
+ },
+ "252137": {
+  "tytul": "Maze Exhausts — 22 New Exhausts in the Workshop, Fitted to 147 Cars [ViceHook, VISE]",
+  "link": "https://libertycity.net/files/gta-6/252137-maze-exhausts-22-new-exhausts-in-the.html",
+  "data": "2026-12-30",
+  "autor": "maze179 (rfg533)",
+  "kategoria": [
+   "Mods",
+   "Various mods"
+  ],
+  "opis": "Maze Exhausts is an add-on for GTA 6 (GTA VI) on PC that adds 22 new exhausts , made from scratch, to the workshop right next to the game's own. Most of them are proper pipes for proper cars: slash cuts, twins, quads, carbon and burnt titaniu...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-exhausts-22-new-exhausts-in-the_1798658800_479764.webp"
+ },
+ "252136": {
+  "tytul": "RouteGuide — In-World GPS Turn Arrows and a Waypoint Beacon [ViceHook, VISE]",
+  "link": "https://libertycity.net/files/gta-6/252136-routeguide-in-world-gps-turn-arrows-and.html",
+  "data": "2026-12-30",
+  "autor": "banane-dev",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "RouteGuide is a GPS mod for GTA 6 (GTA VI) Story Mode on PC: set a waypoint on the map and the game's own race chevrons appear along the outside of the next turn, while a translucent column marks your destination and narrows as you approach. T...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/routeguide-in-world-gps-turn-arrows-and_1798658761_776668.webp"
+ },
+ "252135": {
+  "tytul": "SaddleGear — Motorcycle Stash Bags, Outfit Changes at Your Bike and Stash Value on the Map [ViceHook, VISE]",
+  "link": "https://libertycity.net/files/gta-6/252135-saddlegear-motorcycle-stash-bags-outfit.html",
+  "data": "2026-12-30",
+  "autor": "banane-dev",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "SaddleGear is an ASI plugin for GTA 6 (GTA VI) Story Mode on PC that lets you stash cash and loot bags on your motorcycle. A bike starts with two bag slots, and StashSize can raise that to 4, 6, 8 or 10. Walk up to the tail of a parked bike to load...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/saddlegear-motorcycle-stash-bags-outfit_1798658741_728126.webp"
+ },
+ "252134": {
+  "tytul": "TradeIn — Sell Your Weapons at Gun Shops with Daily Shop Bonuses and Limits [ViceHook, VISE]",
+  "link": "https://libertycity.net/files/gta-6/252134-tradein-sell-your-weapons-at-gun-shops.html",
+  "data": "2026-12-30",
+  "autor": "banane-dev",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "TradeIn is an ASI plugin for GTA 6 (GTA VI) Story Mode on PC that lets you sell the weapons you carry at gun shops and at the weapon counters of supported pawn shops. You see the value right in the weapon wheel and the shop bonuses on the map, and ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tradein-sell-your-weapons-at-gun-shops_1798658713_897653.webp"
+ },
+ "252133": {
+  "tytul": "Pickpocket — Sneak Up Behind Pedestrians and Steal Their Cash [VISE, PengVIn]",
+  "link": "https://libertycity.net/files/gta-6/252133-pickpocket-sneak-up-behind-pedestrians.html",
+  "data": "2026-12-30",
+  "autor": "CluckinDev",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Pickpocket is a single-player mod for GTA 6 (GTA VI) on PC that adds pickpocketing: get within arm's reach behind someone and hold the PICKPOCKET prompt, and your hand really goes for the pocket. From the front or the side there is no prompt...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pickpocket-sneak-up-behind-pedestrians_1798658691_284618.webp"
+ },
+ "252132": {
+  "tytul": "Animations — Sit, Lie Down, Dance or Work Out Anywhere from a Pose List [VISE, PengVIn]",
+  "link": "https://libertycity.net/files/gta-6/252132-animations-sit-lie-down-dance-or-work.html",
+  "data": "2026-12-30",
+  "autor": "CluckinDev",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Animations is a single-player mod for GTA 6 (GTA VI) on PC: your character can sit, lie down, dance or work out anywhere by picking a pose from the game's own list menu. Each pose plays with the game's own way in and out. The mod is made ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/animations-sit-lie-down-dance-or-work_1798658674_138302.webp"
+ },
+ "252131": {
+  "tytul": "Steadyscope — Smooth Mouse Aiming Through Sniper Scopes and Optics [VODKA]",
+  "link": "https://libertycity.net/files/gta-6/252131-steadyscope-smooth-mouse-aiming-through.html",
+  "data": "2026-12-30",
+  "autor": "isidrosantiago",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Steadyscope gives you smooth mouse aiming through sniper scopes and optics in GTA 6 (GTA VI) on the PC build with VODKA. On VODKA the mouse turns the view just as fast in a scope as without one, so in a strong scope every small move of the mouse ma...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/steadyscope-smooth-mouse-aiming-through_1798658238_218641.webp"
+ },
+ "252130": {
+  "tytul": "Slopcast — Your Own Radio Stations from Your Music in the In-Car Radio Menu (Row or Wheel) [VODKA]",
+  "link": "https://libertycity.net/files/gta-6/252130-slopcast-your-own-radio-stations-from.html",
+  "data": "2026-12-30",
+  "autor": "isidrosantiago",
+  "kategoria": [
+   "Mods",
+   "New sounds"
+  ],
+  "opis": "Slopcast is a GTA 6 (GTA VI) mod that adds your own radio stations to the in-car station menu. Songs play through the game's own audio engine, and the menu shows each station's logo and name plus the title and artist of the current song. ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/slopcast-your-own-radio-stations-from_1798658215_160164.webp"
+ },
+ "252129": {
+  "tytul": "AutoStash — Automatically Packs Trunk Loot into Fewer Stash Bags [ViceHook, VISE]",
+  "link": "https://libertycity.net/files/gta-6/252129-autostash-automatically-packs-trunk.html",
+  "data": "2026-12-30",
+  "autor": "banane-dev",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "AutoStash is a plugin for GTA 6 (GTA VI) on PC that automatically packs compatible loot in a trunk into fewer stash bags. Two half-full bags of marked bills can become one full bag. It checks the quantity of each item type after every move, loot st...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/autostash-automatically-packs-trunk_1798658176_804507.webp"
+ },
+ "252128": {
+  "tytul": "AirPods Pro — Apple Earbuds in Place of Jason and Lucia's In-Game Earbuds [VODKA, VISE]",
+  "link": "https://libertycity.net/files/gta-6/252128-airpods-pro-apple-earbuds-in-place-of.html",
+  "data": "2026-12-30",
+  "autor": "VERSACHIinc",
+  "kategoria": [
+   "Skins",
+   "New clothes"
+  ],
+  "opis": "AirPods Pro is a clothing mod for the PC build of GTA 6 (GTA VI) that replaces the game's in-ear earbuds with Apple AirPods Pro for both Jason and Lucia. Nothing new is added to the stores: you buy or put on the same earbuds as before, and the...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/airpods-pro-apple-earbuds-in-place-of_1798658140_856239.webp"
+ },
+ "250213": {
+  "tytul": "GTA 6 Superpowers mod - with Fast Travel, Wait system and Character select added",
+  "link": "https://libertycity.net/files/gta-6/250213-gta-6-superpowers-mod-with-fast-travel.html",
+  "data": "2026-12-15",
+  "autor": "ForestHue",
+  "kategoria": [
+   "Mods",
+   "Various mods"
+  ],
+  "opis": "GTA VI Superpowers Mod with extras (wait system, fast travel, character swap built into the menu with save!) Created by Forest Hue Version 0.5 | GTA VI Story Mode | VODKA | Keyboard & Controller Support For 0.5 - Lightsaber added, with saber throw...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-superpowers-mod-with-fast-travel_1798654358_339954.webp"
+ },
+ "252124": {
+  "tytul": "Vice Coast Living — Real Estate with Your Own Apartments, Garages, a Floor Plan Editor and Tenants",
+  "link": "https://libertycity.net/files/gta-6/252124-vice-coast-living-real-estate-with-your.html",
+  "data": "2026-12-30",
+  "autor": "is2baad",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Vice Coast Living (VCL) is a free, open-source real estate mod for the story mode of GTA 6 (GTA VI) on PC. Draw an apartment on your PC without starting the game, walk through it in 3D, then open its door in Vice City: buy it, park your car under i...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-coast-living-real-estate-with-your_1798654161_82267.webp"
+ },
+ "252123": {
+  "tytul": "Special Weapons Buyable — 22 Special Weapons and Non-Lethal Ammo in the Gun Shops",
+  "link": "https://libertycity.net/files/gta-6/252123-special-weapons-buyable-22-special.html",
+  "data": "2026-12-30",
+  "autor": "Solilord",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Special Weapons Buyable is a story mode mod for GTA 6 (GTA VI) on PC that lets you buy the game's special weapons natively in the gun shop menu, like any other weapon, with no trainer and no extra mod menu. These weapons are already in the gam...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/special-weapons-buyable-22-special_1798654131_453217.webp"
+ },
+ "252121": {
+  "tytul": "Off the Grid — Campers from Crazy Al's, Tents, Cookouts and Kayaks",
+  "link": "https://libertycity.net/files/gta-6/252121-off-the-grid-campers-from-crazy-als.html",
+  "data": "2026-12-30",
+  "autor": "ShammerIt",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Off the Grid is a single-player outdoors mod for GTA 6 (GTA VI) on PC: buy a camper from Crazy Al, pitch a tent by the river or load a kayak onto a pickup and find a beach of your own. Stop for a quick cookout, or leave camp standing while you head...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/off-the-grid-campers-from-crazy-als_1798654114_693971.webp"
+ },
+ "252120": {
+  "tytul": "Game DeVIce — a Playable Game Boy Color in Your Character's Hands with a Link Cable [PengVIn, Linux]",
+  "link": "https://libertycity.net/files/gta-6/252120-game-device-a-playable-game-boy-color.html",
+  "data": "2026-12-30",
+  "autor": "StrawberryEggRoll",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Game DeVIce is a native GTA 6 (GTA VI) mod for PengVIn on Linux: your character takes out a Game Boy Color and you play your own cartridges on it right in the game. It is based on the Digamma emulator, with the Game Boy Color 3D model by Wikiti. ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/game-device-a-playable-game-boy-color_1798654043_858173.webp"
+ },
+ "252119": {
+  "tytul": "Indonesia Localization (ANWindonesia) — Indonesian Translation of Menus, Hints and Dialogue",
+  "link": "https://libertycity.net/files/gta-6/252119-indonesia-localization-anwindonesia.html",
+  "data": "2026-12-30",
+  "autor": "attala28",
+  "kategoria": [
+   "Various files",
+   "Translations and localizations"
+  ],
+  "opis": "Indonesia Localization (ANWindonesia) translates GTA 6 (GTA VI) into Indonesian on the PC build 1.0.2.1: menus, buttons, on-screen hints and character dialogue. Since version 1.2.1 the mod is a small open-source Rust loader (about 270 KB) plus an e...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/indonesia-localization-anwindonesia_1798654012_365257.webp"
+ },
+ "252118": {
+  "tytul": "Sticky Situation — Sticky Bomb Power from Harmless to a Hydrogen Bomb with a Mushroom Cloud and Shock Wave [VISE]",
+  "link": "https://libertycity.net/files/gta-6/252118-sticky-situation-sticky-bomb-power-from.html",
+  "data": "2026-12-30",
+  "autor": "BlackPaw21",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Sticky Situation is a VISE script that adds a menu to GTA 6 (GTA VI) deciding how hard your sticky bombs hit: from a harmless charge for doors and safes to a hydrogen bomb with a white flash, a boiling fireball, a mushroom cloud 5 kilometres high...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sticky-situation-sticky-bomb-power-from_1798653800_679228.webp"
+ },
+ "252117": {
+  "tytul": "Pops & Bangs — Exhaust Crackles, Bangs and Flames, Rev Limiter and Launch Control [PengVIn, Linux]",
+  "link": "https://libertycity.net/files/gta-6/252117-pops-bangs-exhaust-crackles-bangs-and.html",
+  "data": "2026-12-30",
+  "autor": "M45k3L",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "Pops & Bangs is an exhaust sound and effects mod for GTA 6 (GTA VI): crackles, bangs, a DSG brap and flames from the exhaust on lift-off, gear changes, the rev limiter and launch control. It uses the exhaust sounds the game already has and ships no...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pops-bangs-exhaust-crackles-bangs-and_1798653771_566226.webp"
+ },
  "251910": {
   "tytul": "WorldSmith Trainer 2026.12.30",
   "link": "https://libertycity.net/files/gta-6/251910-worldsmith-trainer-2026-12-30.html",
@@ -47,30 +647,6 @@
   "opis": "VicePeds 1.0.6 – Autosave Patch (Unofficial). Stops the autosave from switching you back to your original character while you play as a model. Requirements: GTA VI running on VODKA ViceHook 0.9.1 or newer VicePeds 1.0.6 installed Insta...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicepeds-1-0-6-autosave-patch_1797992306_982314.webp"
  },
- "251605": {
-  "tytul": "FieldKit",
-  "link": "https://libertycity.net/files/gta-6/251605-fieldkit.html",
-  "data": "2026-12-27",
-  "autor": "choppywee",
-  "kategoria": [
-   "Programs",
-   "Mod Menus and Trainers"
-  ],
-  "opis": "FIELDKIT RPG — V2.6.4 Cumulative Update Since V2.4.2 This update significantly expands FieldKit's RPG progression, live inventory, equipment management, combat mechanics, controller accessibility, and ammunition logistics. Existing settlement, ...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/field-kit-v1-0-9c_1798330731_136637.webp"
- },
- "252004": {
-  "tytul": "Cavalo Redemption VI v0.8.3",
-  "link": "https://libertycity.net/files/gta-6/252004-cavalo-redemption-vi-v0-8-3.html",
-  "data": "2026-12-30",
-  "autor": "chinagolpista666",
-  "kategoria": [
-   "Mods",
-   "Scripts"
-  ],
-  "opis": "Cavalo Redemption VI v0.8.3 for GTA 6 This mod adds a horse-riding system inspired by Red Dead Redemption 2 to GTA 6. Call your horse, mount up, gallop across the map, or have it follow you on foot. The rider's movements respond to the horse�...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cavalo-redemption-vi_1798577573_747449.webp"
- },
  "250397": {
   "tytul": "Fish Basket – Keep, Grill, Eat & Sell Your Catch",
   "link": "https://libertycity.net/files/gta-6/250397-fish-basket-keep-grill-eat-sell-your.html",
@@ -82,6 +658,30 @@
   ],
   "opis": "Keep the fish you catch, deliver orders from restaurants and bars, sell them to fish buyers, or grill and eat them to restore health. 49 species in four rarities, 1-click installer, controller and keyboard, English, German or Spanish. New in 1.8.1: ...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fish-basket-keep-grill-eat-sell-your_1798572361_551851.webp"
+ },
+ "250628": {
+  "tytul": "Tallaloko Resort Membership — Lifetime Resort Access",
+  "link": "https://libertycity.net/files/gta-6/250628-tallaloko-resort-membership-lifetime.html",
+  "data": "2026-12-30",
+  "autor": "OfficerDoofy",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "A VISE Luau script letting you buy a lifetime membership at the Tallaloko Lakeside Resort entrance sign for 100,000 dollars so security and guard dogs leave you alone. The membership covers both Jason and Lucia and persists in your story save. Main ...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tallaloko-resort-membership_1797710376_854011.webp"
+ },
+ "250016": {
+  "tytul": "Mobile Mechanic",
+  "link": "https://libertycity.net/files/gta-6/250016-mobile-mechanic.html",
+  "data": "2026-12-30",
+  "autor": "OfficerDoofy",
+  "kategoria": [
+   "Mods",
+   "Scripts"
+  ],
+  "opis": "You can now call a mechanic directly from your phone. After placing a call, a service van will drive to your location, and the mechanic will get out and walk over to your vehicle to provide assistance on the spot. The mechanic arrives in either a Bis...",
+  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mobile-mechanic_1797755146_710360.webp"
  },
  "251005": {
   "tytul": "Leonida Dispatch FR/EN/ES/DE/ZH/RU/UK/TR – Police & SWAT & MILITARY",
@@ -190,18 +790,6 @@
   ],
   "opis": "Play GTA VI as anyone. Press F3 and turn into any of about 1,400 of the game's own characters, or bring in a 3D model of your own. You see a live preview before you pick.VicePeds Continued carries on VicePeds by FrosttysBots, starting from versi...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicepeds-continued-play-as-anyone-or_1798606937_782473.webp"
- },
- "252065": {
-  "tytul": "KZIOX Real 3.0",
-  "link": "https://libertycity.net/files/gta-6/252065-kziox-real-3-0.html",
-  "data": "2026-12-30",
-  "autor": "Kziox",
-  "kategoria": [
-   "Mods",
-   "Graphic mods"
-  ],
-  "opis": "KZIOX REAL 3.0 by Kziox GTA VI that looks like real life. Real light for the whole day, a small AI that works on the picture while you play, new roads, grass and sand, and a chest camera that feels like watching body cam footage. NEW IN 3.0: KZIOX ...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_191337.webp"
  },
  "252080": {
   "tytul": "Hunger — light hunger and survival mechanic for GTA VI",
@@ -758,18 +1346,6 @@
   "opis": "Seaway (Drive on Water) for GTA 6 Updated to 0.6 (Hotfix Reapplied — wasn't loading after game restart) Better Stability on the water. Better transitions into water. Vehicles now stay floating upon exiting in water. I added a vehicle ent...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seaways_1798550011_279989.webp"
  },
- "252016": {
-  "tytul": "Anything Goes v1.1.0 — Keep Police Vehicles and Taxis",
-  "link": "https://libertycity.net/files/gta-6/252016-anything-goes-v1-1-0-keep-police.html",
-  "data": "2026-12-30",
-  "autor": "0KZ00MER",
-  "kategoria": [
-   "Mods",
-   "Scripts"
-  ],
-  "opis": "Anything Goes v1.1.0 — Keep Police Vehicles and Taxis for GTA 6 No restrictions — almost any vehicle is yours to keep! Steal a police vehicle or taxi, register it at Moses' garage, and make it your own. Scooter Bros will deliver it while preser...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/anything-goes-keep-police-cars-and-taxis_1798586186_445923.webp"
- },
  "251962": {
   "tytul": "Vehicle Settings and Profile Saving",
   "link": "https://libertycity.net/files/gta-6/251962-vehicle-settings-and-profile-saving.html",
@@ -889,18 +1465,6 @@
   ],
   "opis": "This is a fork adapted to work exclusively with the native engine of the Tequila launcher. It was not created or reviewed by LoronsoDev. Please report any issues with this version here rather than contacting the original author. What the mod does ...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/auto-indicators-for-tequila-mod-ot_1798576833_18182.webp"
- },
- "251796": {
-  "tytul": "Russian Vice City (v1.5.1) — Live AI Radio for GTA VI (All Players, No VPN • .exe)",
-  "link": "https://libertycity.net/files/gta-6/251796-russian-vice-city-v1.5.1-live-ai-radio-for-gta-vi-all-players-no-vpn-.exe.html",
-  "data": "2026-12-28",
-  "autor": "GabbyBoss",
-  "kategoria": [
-   "Mods",
-   "Scripts"
-  ],
-  "opis": "The mod adds live Russian hosts to GTA VI radio broadcasts, playing over your regular music. It works with Yandex Music, Spotify, VK Music, YouTube Music, Apple Music, SoundCloud, AIMP, foobar2000, VLC, and any browser on Windows. What’s new in v1.5...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/russkijj-vajjs-siti-v1-5-zhivoe-ii_1798571868_761191.webp"
  },
  "252000": {
   "tytul": "MakeWay – Honk for Room on Highways",
@@ -2707,18 +3271,6 @@
   "opis": "Leonida Link connects your GTA VI Story Mode save file to Leonida Tracker, a free website that tracks your progress and helps you find everything you still need to complete the game at 100%. The mod reads your save data and links it to the website, w...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tracker-link-otslezhivanie_1798404843_526925.webp"
  },
- "251682": {
-  "tytul": "Ayla Speedometers - Day & Night [VISE only]",
-  "link": "https://libertycity.net/files/gta-6/251682-ayla-speedometers-day-night-vise-only.html",
-  "data": "2026-12-27",
-  "autor": "Евгений Шитин",
-  "kategoria": [
-   "Mods",
-   "Scripts"
-  ],
-  "opis": "Ayla adds 11 speedometers to GTA VI. Pick a default for everyday driving, give your favorite sports car a gauge of its own, and watch the backlighting fade in at dusk. Ayla remembers your choice for every vehicle of the same model. What's new ...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ayla-speedometers-day-night-vise-only_1798388177_181297.webp"
- },
  "251717": {
   "tytul": "Leonida Campfire – Campfire, Rest and Music in GTA 6",
   "link": "https://libertycity.net/files/gta-6/251717-leonida-campfire-campfire-rest-and.html",
@@ -3164,18 +3716,6 @@
   ],
   "opis": "Pear Karaoke is a companion modification for Pear Music in GTA VI that displays synchronized song lyrics near the top center of the screen. Lyrics appear while listening through the Pear Music car radio or using in-game headphones. The modification f...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pear-karaoke-sinkhronizirovannye-teksty_1798362052_265333.webp"
- },
- "251484": {
-  "tytul": "Soul Swapper",
-  "link": "https://libertycity.net/files/gta-6/251484-soul-swapper.html",
-  "data": "2026-12-26",
-  "autor": "RamenBoi33",
-  "kategoria": [
-   "Skins",
-   "Character changing"
-  ],
-  "opis": "Soul Swapper lets you give Lucia the head, face, body and skin of other women in the game. Hair, makeup and clothing are still handled through the game's own salons and shops. The mod expands the game's customization options rather than rep...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/607830a6f6bdb86dd605cc4fd876ac14.webp"
  },
  "251640": {
   "tytul": "Better Wiper Blades",
@@ -6288,18 +6828,6 @@
   "opis": "Cash For Guns allows you to sell unwanted weapons at gun stores in GTA VI and earn in-game money. Instead of letting collected and unused firearms clutter your inventory, you can turn them into cash. Simply walk up to a gun store clerk, look at them ...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cash-for-guns-prodazha-oruzhija-za-dengi_1798056380_816971.webp"
  },
- "251162": {
-  "tytul": "WAiNK Scanner from vehicle & Scooter Bros Stats",
-  "link": "https://libertycity.net/files/gta-6/251162-waink-scanner-from-vehicle-scooter-bros.html",
-  "data": "2026-12-23",
-  "autor": "Says24",
-  "kategoria": [
-   "Mods",
-   "Scripts"
-  ],
-  "opis": "Extends the native WAiNK vehicle scanner, Pay 'n' Spray stats panel, and the in-phone Scooter Bros vehicle delivery app for VISE . All features work through the game's built-in UI without custom overlays. Features Instant WA...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/waink-scanner-from-vehicle-scooter-bros_1798328448_169514.webp"
- },
  "251161": {
   "tytul": "Brake Tuning in Vehicle Workshops",
   "link": "https://libertycity.net/files/gta-6/251161-brake-tuning-in-vehicle-workshops.html",
@@ -7225,18 +7753,6 @@
   ],
   "opis": "Fath’s Muzzle Blast is a visual enhancement mod for GTA VI that makes gunfire effects more detailed and realistic. Every shot produces a narrow, pale jet of smoke that bursts out of the barrel, expands, disperses and disappears within a fraction of a...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-muzzle-blast-realistichnye_1797968501_847659.webp"
- },
- "250213": {
-  "tytul": "GTA 6 Superpowers mod - with Fast Travel and Wait system added",
-  "link": "https://libertycity.net/files/gta-6/250213-gta-6-superpowers-mod-with-fast-travel.html",
-  "data": "2026-12-15",
-  "autor": "ForestHue",
-  "kategoria": [
-   "Mods",
-   "Various mods"
-  ],
-  "opis": "GTA VI Superpowers Mod Created by Forest Hue Version 0.4 | GTA VI Story Mode | VODKA | Keyboard & Controller Support For 0.4 - Now works with VISE (VI Emotes, VISE Menu, etc.). Put only Superhero.asi in VISE's plugins folder and keep VISE'...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-superpowers-mod-with-fast-travel_1797365454_329609.webp"
  },
  "251010": {
   "tytul": "Fath’s Real Gun Names — Real Weapon Names",
@@ -13422,30 +13938,6 @@
   ],
   "opis": "HoloCatt’s EMS JOB is an extensive GTA VI modification that allows you to work as an emergency medical technician and save lives across the state of Leonida. The mod introduces a complete emergency response system: answer 911 calls, travel to injured...",
   "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/holocatts-ems-job-dlja-gta-6-rabota_1797741325_396280.webp"
- },
- "250016": {
-  "tytul": "Mobile Mechanic",
-  "link": "https://libertycity.net/files/gta-6/250016-mobile-mechanic.html",
-  "data": "2026-12-14",
-  "autor": "OfficerDoofy",
-  "kategoria": [
-   "Mods",
-   "Scripts"
-  ],
-  "opis": "You can now call a mechanic directly from your phone. After placing a call, a service van will drive to your location, and the mechanic will get out and walk over to your vehicle to provide assistance on the spot. The mechanic arrives in either a Bis...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mobile-mechanic_1797755146_710360.webp"
- },
- "250628": {
-  "tytul": "Tallaloko Resort Membership — Lifetime Resort Access",
-  "link": "https://libertycity.net/files/gta-6/250628-tallaloko-resort-membership-lifetime.html",
-  "data": "2026-12-19",
-  "autor": "OfficerDoofy",
-  "kategoria": [
-   "Mods",
-   "Scripts"
-  ],
-  "opis": "A VISE Luau script letting you buy a lifetime membership at the Tallaloko Lakeside Resort entrance sign for 100,000 dollars so security and guard dogs leave you alone. The membership covers both Jason and Lucia and persists in your story save. Main ...",
-  "obraz": "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tallaloko-resort-membership_1797710376_854011.webp"
  },
  "250359": {
   "tytul": "Agii's Euphoria — realistic ragdoll physics, injury reactions, and fist fights",
